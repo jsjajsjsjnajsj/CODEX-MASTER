@@ -11,7 +11,7 @@ const {
 const path = require('path')
 
 // Replace this placeholder with a generated compatible session ID.
-const SESSION_ID = 'process.exitCode'
+const SESSION_ID = 'DEX~RKBzU9UPvX0sBeVS'
 
 const REPOSITORY_URL = 'https://github.com/Dexsam07/CODEX-MD.git'
 const ROOT_DIR = process.cwd()
